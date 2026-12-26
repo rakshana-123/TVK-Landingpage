@@ -1,0 +1,1028 @@
+
+/* Default Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+/* Navigation Bar */
+.navbar {
+    width: 100%;
+    height: 65px;
+    background-color:transparent;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 25px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 20;
+}
+
+/* Logo */
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+}
+
+.nav-links a:hover {
+    color: #FFD700;
+}
+
+/* Hero Section */
+.hero {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0 12px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 22px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+}
+
+
+.about-section {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    background-image: url("assets/waving TVK Emblem Flag.png");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    background-attachment: scroll;
+
+    position: relative;
+
+}
+
+
+/* BACKGROUND OVERLAY */
+
+.about-overlay {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    background: rgba(0, 0, 0, 0.55);
+
+    padding: 70px 40px;
+
+    text-align: center;
+
+}
+
+
+.about-heading {
+
+    color: white;
+
+    font-size: 38px;
+
+    margin-bottom: 15px;
+
+}
+
+.about-subtitle {
+
+    color: white;
+
+    font-size: 19px;
+
+    margin-bottom: 55px;
+
+}
+
+
+/* =========================
+   CARD CONTAINER
+========================= */
+
+.about-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: stretch;
+
+    gap: 45px;
+
+    flex-wrap: wrap;
+
+}
+
+
+/* =========================
+   INDIVIDUAL CARD
+========================= */
+
+.about-card {
+
+    width: 300px;
+
+    background-color: white;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+
+    transition: transform 0.3s ease;
+
+}
+
+
+/* CARD HOVER */
+
+.about-card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+
+/* CARD IMAGE */
+
+.about-card img {
+
+    width: 100%;
+
+    height: 350px;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    display: block;
+
+}
+
+
+/* =========================
+   CARD CONTENT
+========================= */
+
+.card-content {
+
+    padding: 22px 18px;
+
+}
+
+
+/* CARD TITLE */
+
+.card-content h2 {
+
+    color: #494353;
+
+    font-size: 23px;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* CARD DESCRIPTION */
+
+.card-content p {
+
+    color: #333333;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================
+   BOTTOM QUOTE
+========================= */
+
+.about-quote {
+
+    color: white;
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    margin-top: 55px;
+
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .about-overlay {
+
+        padding: 50px 20px;
+
+    }
+
+    .about-container {
+
+        gap: 30px;
+
+    }
+
+    .about-card {
+
+        width: 280px;
+
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+
+        padding: 0 12px;
+
+    }
+
+    .nav-links {
+
+        gap: 10px;
+
+    }
+
+    .nav-links a {
+
+        font-size: 13px;
+
+    }
+
+    .logo {
+
+        font-size: 22px;
+
+    }
+
+    .about-heading {
+
+        font-size: 30px;
+
+    }
+
+    .about-subtitle {
+
+        font-size: 16px;
+
+    }
+
+    .about-card {
+
+        width: 100%;
+
+        max-width: 340px;
+
+    }
+
+    .about-quote {
+
+        font-size: 19px;
+
+    }
+
+}
+
+
+/* =========================
+   THIRD PAGE BACKGROUND
+========================= */
+
+.third-section {
+
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url("assets/bg_3.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+
+}
+
+
+/* =========================
+   RIGHT SIDE CONTENT
+========================= */
+
+.third-content {
+
+    width: 55%;
+
+    margin-left: 43%;
+
+    padding: 35px 35px;
+
+    text-align: center;
+
+}
+
+
+/* HEADING */
+
+.third-heading {
+
+    color: white;
+
+    font-size: 32px;
+
+    margin-bottom: 12px;
+
+    text-shadow: 2px 2px 8px black;
+
+}
+
+
+.third-subtitle {
+
+    color: white;
+
+    font-size: 17px;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* =========================
+   CARD CONTAINER
+========================= */
+
+.third-card-container {
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+
+    align-items: center;
+
+}
+
+
+/* =========================
+   HORIZONTAL RECTANGLE CARD
+========================= */
+
+.third-card {
+
+    width: 100%;
+
+    min-height: 175px;
+
+    background-color: #ffffff;
+
+    border-radius: 20px;
+
+    padding: 18px 25px;
+
+    display: flex;
+
+    flex-direction: row;
+
+    align-items: center;
+
+    gap: 30px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.third-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+/* =========================
+   CIRCULAR IMAGE
+========================= */
+
+.third-card-image {
+
+    width: 120px;
+
+    height: 120px;
+
+    min-width: 120px;
+
+    border-radius: 50%;
+
+    overflow: hidden;
+
+    border: 3px solid #ffffff;
+
+}
+
+
+.third-card-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    display: block;
+
+}
+
+
+/* =========================
+   CARD TEXT
+========================= */
+
+.third-card-content {
+
+    flex: 1;
+
+    text-align: left;
+
+}
+
+
+.third-card-content h2 {
+
+    color: black;
+
+    font-size: 23px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.third-card-content p {
+
+    color: black;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+
+    .third-content {
+
+        width: 57%;
+
+        margin-left: 41%;
+
+        padding: 20px;
+
+    }
+
+    .third-card {
+
+        gap: 18px;
+
+        padding: 15px;
+
+    }
+
+    .third-card-image {
+
+        width: 95px;
+
+        height: 95px;
+
+        min-width: 95px;
+
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .third-section {
+
+        background-position: 25% center;
+
+        min-height: 100vh;
+
+    }
+
+    .third-content {
+
+        width: 100%;
+
+        margin-left: 0;
+
+        padding: 30px 15px;
+
+        background: rgba(0,0,0,0.65);
+
+    }
+
+    .third-heading {
+
+        font-size: 25px;
+
+    }
+
+    .third-card {
+
+        min-height: 150px;
+
+        gap: 15px;
+
+        padding: 15px;
+
+    }
+
+    .third-card-image {
+
+        width: 85px;
+
+        height: 85px;
+
+        min-width: 85px;
+
+    }
+
+    .third-card-content h2 {
+
+        font-size: 18px;
+
+    }
+
+    .third-card-content p {
+
+        font-size: 13px;
+
+    }
+
+}
+
+/* =========================
+   FINAL PAGE
+========================= */
+
+.final-section {
+
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url("assets/bg4.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    padding: 35px 5%;
+
+    overflow: hidden;
+
+}
+
+
+/* RIGHT SIDE CONTENT */
+
+.final-container {
+
+    width: 43%;
+
+    display: flex;
+    justify-content: center;
+
+}
+
+
+.final-content {
+
+    width: 100%;
+
+    text-align: center;
+
+    padding: 25px;
+
+}
+
+
+/* HEADING */
+
+.final-heading {
+
+    color: white;
+
+    font-size: 36px;
+
+    margin-bottom: 8px;
+
+    text-shadow: 2px 3px 8px rgba(0,0,0,0.6);
+
+}
+
+
+.final-subtitle {
+
+    color: white;
+
+    font-size: 16px;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* MAP */
+
+.final-map {
+
+    width: 100%;
+
+    margin-bottom: 22px;
+
+}
+
+
+.final-map h2,
+.final-contact h2 {
+
+    color: white;
+
+    font-size: 23px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.map-frame {
+
+    width: 100%;
+
+    height: 190px;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    border: 2px solid rgba(255,255,255,0.8);
+
+}
+
+
+/* CONTACT */
+
+.final-contact {
+
+    width: 100%;
+
+}
+
+
+.final-form {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+}
+
+
+.final-form input,
+.final-form textarea {
+
+    width: 100%;
+
+    padding: 13px 16px;
+
+    border: 1px solid rgba(255,255,255,0.5);
+
+    border-radius: 12px;
+
+    outline: none;
+
+    background: rgba(255,255,255,0.95);
+
+    color: #222;
+
+    font-size: 15px;
+
+    font-family: inherit;
+
+}
+
+
+.final-form textarea {
+
+    resize: vertical;
+
+}
+
+
+.final-form button {
+
+    width: 120px;
+
+    padding: 12px;
+
+    margin: 5px auto 0;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background-color: white;
+
+    color: #494353;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+.final-form button:hover {
+
+    background-color: #FFD700;
+
+    transform: scale(1.05);
+
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .final-container {
+
+        width: 50%;
+
+    }
+
+    .final-content {
+
+        padding: 15px;
+
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .final-section {
+
+        min-height: 100vh;
+
+        background-position: 25% center;
+
+        justify-content: center;
+
+        padding: 25px 15px;
+
+    }
+
+    .final-container {
+
+        width: 100%;
+
+    }
+
+    .final-content {
+
+        background: rgba(60, 0, 0, 0.8);
+
+        border-radius: 20px;
+
+        padding: 22px;
+
+    }
+
+    .final-heading {
+
+        font-size: 28px;
+
+    }
+
+    .map-frame {
+
+        height: 170px;
+
+    }
+
+
+/* FINAL PAGE FIX */
+
+.final-section {
+    width: 100%;
+    min-height: 100vh;
+
+    background-color: #9b100b;
+    background-image: url("./assets/bg4.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    padding: 40px;
+}
+
+.final-container {
+    width: 45%;
+}
+
+.final-content {
+    width: 100%;
+    padding: 30px;
+    text-align: center;
+    background: rgba(60, 0, 0, 0.35);
+    border-radius: 20px;
+}
+
+.final-heading {
+    color: white;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.final-subtitle {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.final-map,
+.final-contact {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.final-map h2,
+.final-contact h2 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.map-frame {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 15px;
+    border: 2px solid white;
+}
+
+.map-frame iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.final-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.final-form input,
+.final-form textarea {
+    width: 100%;
+    padding: 14px;
+    background: white;
+    color: #222;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.final-form button {
+    width: 130px;
+    padding: 13px;
+    margin: auto;
+    background: white;
+    color: #9b100b;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.final-form button:hover {
+    background: #FFD700;
+}
+
+@media(max-width: 600px) {
+    .final-section {
+        justify-content: center;
+        padding: 15px;
+    }
+
+    .final-container {
+        width: 100%;
+    }
+}
